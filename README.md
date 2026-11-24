@@ -1,0 +1,1 @@
+# NextCartFull-stack Next.js e-commerce store and admin dashboard.
